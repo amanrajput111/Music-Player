@@ -1,0 +1,88 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.nav-arrows {
+  display: flex;
+  gap: 16px;
+}
+
+.arrow-btn {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: var(--text-base);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.arrow-btn:hover {
+  transform: scale(1.1);
+}
+
+.auth-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.btn-signup {
+  color: var(--text-subdued);
+  font-weight: 700;
+  font-size: 1rem;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.btn-signup:hover {
+  color: var(--text-base);
+  transform: scale(1.05);
+}
+
+.btn-upgrade {
+  background-color: var(--essential-base);
+  color: #000;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 500px;
+  transition: transform 0.2s;
+}
+
+.btn-upgrade:hover {
+  transform: scale(1.04);
+}
+
+.profile-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-btn {
+  background-color: #333;
+  color: var(--text-base);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.btn-logout {
+  color: var(--text-subdued);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.btn-logout:hover {
+  color: var(--text-base);
+}

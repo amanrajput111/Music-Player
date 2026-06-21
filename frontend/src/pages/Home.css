@@ -1,0 +1,70 @@
+.home-container {
+  padding: 24px;
+}
+
+.welcome-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  text-align: center;
+  gap: 16px;
+}
+
+.welcome-banner h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.welcome-banner p {
+  color: var(--text-subdued);
+  font-size: 1.125rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-base);
+  letter-spacing: -1px;
+}
+
+.category-section {
+  margin-bottom: 40px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.section-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.show-all {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-subdued);
+  cursor: pointer;
+}
+
+.show-all:hover {
+  text-decoration: underline;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.empty-state {
+  color: var(--text-subdued);
+  font-size: 0.875rem;
+}
